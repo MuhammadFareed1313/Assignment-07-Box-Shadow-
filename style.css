@@ -1,0 +1,45 @@
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:white;
+}
+
+.container{
+    display:grid;
+    grid-template-columns:repeat(3,150px);
+    gap:70px;
+}
+
+.box{
+    width:70px;
+    height:70px;
+    background:red;
+}
+
+/* Top Row */
+.shadow1{
+    box-shadow: 15px 15px 25px blue;
+}
+
+.shadow2{
+    box-shadow: 25px 15px 25px blue;
+}
+
+.shadow3{
+    box-shadow: 35px 15px 20px blue;
+}
+
+/* Bottom Row */
+.inset1{
+    box-shadow: inset 0px 0px 20px blue;
+}
+
+.inset2{
+    box-shadow: inset -20px 0px 20px blue;
+}
+
+.inset3{
+    box-shadow: inset 20px -20px 20px blue;
+}
